@@ -1,0 +1,96 @@
+
+@theme {
+  --color-primary: #22d3ee;
+  --color-secondary: #0f172a;
+  --color-card: #1e293b;
+  --color-text: #f8fafc;
+  --color-muted: #94a3b8;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #020617;
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.1;
+}
+
+.hero-text {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: var(--color-muted);
+}
+
+nav a {
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: var(--color-primary);
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.project-card {
+  background: var(--color-card);
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
+}
+
+
+.project-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 700px) {
+  .project-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+  }
+}
+
+button, a {
+  transition: all 0.3s ease;
+}
+
+input, textarea {
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.3);
+}
+
+footer {
+  font-size: 14px;
+}
+
+html.dark body {
+  background-color: #020617;
+}

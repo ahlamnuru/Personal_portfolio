@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ahlam Nuru | Portfolio</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    html {
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+    }
+
+    p.hero-text {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<header class="fixed w-full bg-slate-900/70 backdrop-blur-md border-b border-slate-800 z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+
+    <a href="#home" class="text-2xl font-bold text-cyan-400">
+      ÃŊ
+    </a>
+
+    <nav class="hidden md:flex gap-8 text-gray-300">
+      <a href="#home" class="hover:text-cyan-400 transition">Home</a>
+      <a href="#about" class="hover:text-cyan-400 transition">About</a>
+      <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
+      <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+      <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+    </nav>
+
+    <button id="themeToggle"
+      class="px-4 py-2 rounded-full bg-cyan-200 hover:bg-cyan-300 transition">
+      🌑
+    </button>
+
+  </div>
+</header>
+
+<section id="home" class="min-h-screen flex items-center pt-24">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-6 items-center">
+
+  
+    <div>
+
+      <p class="text-cyan-400 mb-3"> 👋🏻Hey there, I'm</p>
+
+      <h1 class="font-extrabold leading-tight">
+        Ahlam Nuru
+      </h1>
+
+      <h2 class="text-2xl text-slate-300 mt-4">
+        Software Engineering Student <br>
+        <span class="text-cyan-400">& Frontend Developer</span>
+      </h2>
+
+      <p class="hero-text text-slate-400 mt-6 leading-7">
+        I am a Software Engineering student at Wollo University (KIOT).
+        I enjoy building modern websites using HTML, CSS, Tailwind CSS,
+        and I am currently learning JavaScript and Git/GitHub.
+        I love turning ideas into real projects.
+      </p>
+
+      <div class="flex gap-4 mt-8">
+        <a href="#projects"
+           class="bg-cyan-500 text-black px-6 py-3 rounded-full font-semibold hover:scale-105 transition">
+          View Projects
+        </a>
+
+        <a href="#contact"
+           class="border border-cyan-500 px-6 py-3 rounded-full hover:bg-cyan-500 hover:text-black transition">
+          Contact Me
+        </a>
+      </div>
+
+    </div>
+
+    <div class="flex justify-center">
+      <div class="relative">
+
+        <div class="absolute inset-0 bg-cyan-500 blur-3xl opacity-20 rounded-full"></div>
+
+        <img src="images/portifolio.jpg"
+             class="relative w-[350px] h-[350px] object-cover rounded-full border-4 border-cyan-400"
+             alt="profile" />
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+
+  <h2 class="text-3xl font-bold text-cyan-400 mb-6">About Me</h2>
+
+  <p class="text-slate-300 leading-8">
+    I choose Software Engineering because I love technology, problem solving,
+    and building things that live on the internet. My goal is to become a
+    freelance developer and build my own tech brand in the future.
+    I enjoy learning step by step and improving my skills through real projects.
+  </p>
+
+</section>
+
+
+<section id="skills" class="py-20 px-6 max-w-6xl mx-auto">
+
+  <h2 class="text-3xl font-bold text-cyan-400 mb-10">Skills</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-400">HTML</h3>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-400">CSS</h3>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-400">C++</h3>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-400">Tailwind CSS</h3>
+    </div>
+
+     <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-400">Data Structure & Algorithm</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="skills" class="py-20 px-6 max-w-6xl mx-auto">
+
+  <h2 class="text-3xl font-bold text-cyan-400 mb-10">Still Learning</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-500">JavaScript</h3>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-500">Git & GitHub</h3>
+    </div>
+
+     <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold text-cyan-500">Data base</h3>
+    </div>
+  </div>
+
+</section>
+
+<section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+
+  <h2 class="text-3xl font-bold text-cyan-400 mb-10">Projects</h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold">Blog Preview Card</h3>
+      <p class="text-slate-400 mt-2">HTML + CSS project</p>
+
+      <a href="https://github.com/ahlamnuru/Blog-preview-card"
+         class="text-cyan-400 mt-4 inline-block">
+        View GitHub →
+      </a>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold">QR Code Component</h3>
+      <p class="text-slate-400 mt-2">HTML + CSS project</p>
+
+      <a href="https://github.com/ahlamnuru/qr-code-component"
+         class="text-cyan-400 mt-4 inline-block">
+        View GitHub →
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="py-10 px-6 max-w-6xl mx-auto">
+
+  <div class="grid md:grid-cols-2 gap-6">
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold">Task Manager</h3>
+      <p class="text-slate-400 mt-2">
+        A simple task manager built with HTML, CSS and JavaScript.
+      </p>
+
+      <a href="https://github.com/ahlamnuru/task-manager"
+         class="text-cyan-400 mt-4 inline-block">
+        View GitHub →
+      </a>
+    </div>
+
+    <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+      <h3 class="text-xl font-bold">Portfolio Website</h3>
+      <p class="text-slate-400 mt-2">
+        My personal responsive portfolio using Tailwind CSS.
+      </p>
+      <a href="https://github.com/ahlamnuru/Personal_portfolio.git"
+         class="text-cyan-400 mt-4 inline-block">
+        View GitHub →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="py-20 px-6 max-w-6xl mx-auto">
+
+  <h2 class="text-3xl font-bold text-cyan-400 mb-10">Contact Me</h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <div class="text-slate-300 space-y-4">
+
+      <p>📧 Email: <a href="mailto:ahlamnuru4@gmail.com" class="text-cyan-400 hover:underline">ahlamnuru4@gmail.com</a></p>
+      <p>💻 GitHub: <a href="https://github.com/ahlamnuru" class="text-cyan-400 hover:underline">github.com/ahlamnuru</a></p>
+      <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/ahlam-nuru-5a267a3b1/" class="text-cyan-400 hover:underline">LinkedIn Profile</a></p>
+      <p>📍 <a href="https://maps.app.goo.gl/emvSTjeuheAPDZdD6" class="text-cyan-400 hover:underline">Dessie, Ethiopia</a></p>
+
+    </div>
+
+    <form class="space-y-4">
+
+      <input type="text" placeholder="Your Name"
+        class="w-full p-3 rounded bg-slate-900 border border-slate-700">
+
+      <input type="email" placeholder="Your Email"
+        class="w-full p-3 rounded bg-slate-900 border border-slate-700">
+
+      <textarea placeholder="Your Message"
+        class="w-full p-3 rounded bg-slate-900 border border-slate-700 h-32"></textarea>
+
+      <button type="submit"
+        class="bg-cyan-500 text-black px-6 py-3 rounded-full font-bold hover:scale-105 transition">
+        Send Message
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<footer class="py-10 text-center text-slate-500 border-t border-slate-800">
+
+  © 2026 Ahlam Nuru. All rights reserved.
+
+</footer>
+
+<script>
+  const toggle = document.getElementById("themeToggle");
+  const html = document.documentElement;
+
+  
+  if (localStorage.getItem("theme") === "light") {
+    html.classList.remove("dark");
+  }
+
+  toggle.addEventListener("click", () => {
+    html.classList.toggle("dark");
+
+    
+    if (html.classList.contains("dark")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+  });
+</script>
+
+</body>
+</html>
